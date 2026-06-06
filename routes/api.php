@@ -11,8 +11,8 @@ Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
 
 use App\Http\Controllers\ConsultasController;
 
-// Ruta para el Punto 1 (Prueba de scope)
+//ruta scope
 Route::get('graduates', [ConsultasController::class, 'index']);
 
-// Ruta para el Punto 2 (Egresados,Titulos,Empresas)
+//ruta 2 
 Route::get('consultas-egresados', [ConsultasController::class, 'obtenerEgresadosCompletos']);
